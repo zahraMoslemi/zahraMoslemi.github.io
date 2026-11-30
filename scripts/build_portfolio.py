@@ -24,7 +24,7 @@ dict(id='mgmt', year='2026', type='Preprint', topics='science',
  title='Heterogeneous Graph Alignment for Joint Reasoning and Interpretability',
  authors='Zahra Moslemi, Ziyi Liang, Norbert Fortin, Babak Shahbaba',
  venue='arXiv preprint · Multi-Graph Meta-Transformer (MGMT)',
- summary='A shared meta-graph aligns attention-selected supernodes across heterogeneous graphs, supporting joint prediction and interpretable scientific analysis. Related MGMT work was presented at the NeurIPS 2025 NPGML Workshop (Spotlight).',
+ summary='A shared meta-graph aligns attention-selected supernodes across heterogeneous graphs, supporting joint prediction and interpretable scientific analysis.',
  url='https://arxiv.org/abs/2601.22593', pdf='https://arxiv.org/pdf/2601.22593'),
 dict(id='polaris', year='2026', type='Workshop', topics='agents',
  title='POLARIS: Typed Planning and Governed Execution for Agentic AI in Back-Office Automation',
@@ -264,9 +264,7 @@ home+='''<div class="experience-list">
 <div class="education-item"><h3>BS in Industrial Engineering</h3><p>Sharif University of Technology</p><p class="dates">2016–2020</p></div></div>
 <div><div class="section-heading"><div><h2>Honors &amp; service</h2></div></div><ul class="recognition-list">
 <li>Best Poster Runner-up<span>NeurIPS 2025 · AI4Science Workshop</span></li>
-<li>Best Poster Award<span>NeurIPS 2025 · New Perspectives in Graph Machine Learning Workshop</span></li>
 <li>Gold Reviewer<span>ICML 2026</span></li>
-<li>Henry Samueli Endowed Fellowship<span>University of California, Irvine · 2024</span></li>
 </ul></div></section>
 '''
 home+='''<section class="contact-section" id="contact"><div><h2>Let’s connect</h2><p>I’m interested in research scientist, applied scientist, research engineering, and postdoctoral opportunities in machine learning, biomedical AI, and AI for science.</p></div><a class="button" href="mailto:zmoslemi@uci.edu">Email me <span aria-hidden="true">↗</span></a></section></div>'''+lightbox_html()
